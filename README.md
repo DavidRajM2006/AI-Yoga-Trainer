@@ -1,2 +1,19 @@
-# AI-Yoga-Trainer
-A real-time AI-based yoga pose detection and voice-guided training system that uses computer vision and machine learning to analyze body posture through a webcam, validate pose correctness, provide step-by-step instructions, and deliver live feedback for safe and effective yoga practice.
+
+# 🧘 AI Yoga Trainer
+
+Real-time AI-based yoga pose detection and voice-guided training system.
+
+## Features
+- Webcam-based pose detection
+- ML pose classification
+- Voice instructions & feedback
+- Pose hold validation
+- Clean UI
+
+## Run
+pip install -r requirements.txt
+python ai_yoga_trainer.py
+
+## Controls
+1–5 : Switch poses  
+Q   : Quit
